@@ -14,11 +14,14 @@ return new Promise(resolve => setTimeout(resolve, ms));
 
 }
 
-### Funzione rimuovi elementi tramite ID
+### Funzione rimuovi elementi 
+
+- tramite ID
 
 document.getElementById("elemento").remove();
 
-### Creazione e aggiunta di nuovi elementi tramite ID
+### Creazione e aggiunta di nuovi elementi 
+- tramite ID
 
 let nuovoElemento = document.createElement("h2");
 
